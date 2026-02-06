@@ -1,0 +1,9 @@
+{
+  "name": "Campus Super App",
+  "description": "A comprehensive student dashboard featuring AI-powered email summaries, academic tracking, marketplace, and daily scheduling with a sleek dark mode interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
